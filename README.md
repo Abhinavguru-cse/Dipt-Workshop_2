@@ -87,6 +87,7 @@ cv2.destroyAllWindows()
 
 ## OUTPUT:
 
+<img width="890" height="688" alt="image" src="https://github.com/user-attachments/assets/9c071214-a98a-453e-9485-c7c2d6512ebf" />
 
 
 ## RESULT:
